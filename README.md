@@ -30,10 +30,10 @@ Describe a transaction or accounting question, for example *"classify our 35% in
 > Prepare an IFRS position paper. Entity: pension fund, year-end 31 December 2026. We invested USD 50m for 35% of an infrastructure fund LP; units are redeemable at NAV; we appoint 1 of 5 board members. Question: classification and measurement, and whether it is an associate.
 
 ## What it runs and connects to
-This plugin contains a single skill (instructions only). It includes no scripts, hooks, MCP servers or external dependencies, stores no data, and sends no data anywhere. When verifying references, Claude may use its own built-in web search to read public pages on ifrs.org.
+This plugin contains a single skill (instructions only). It includes no scripts, hooks, MCP servers or external dependencies, stores no data, and sends no data anywhere. When verifying references, Claude may use its own built-in web search to read public pages on the IFRS Foundation website.
 
 ## Disclaimer
-This plugin produces **draft** technical analysis to assist qualified accounting professionals. It is not professional advice and does not replace the judgement of a qualified accountant or auditor. Always verify references against the official standards at https://www.ifrs.org and apply your entity's facts, accounting policies and local regulatory requirements.
+This plugin produces **draft** technical analysis to assist qualified accounting professionals. It is not professional advice and does not replace the judgement of a qualified accountant or auditor. Always verify references against the official standards at the IFRS Foundation website and apply your entity's facts, accounting policies and local regulatory requirements.
 
 IFRS® is a trademark of the IFRS Foundation. This plugin is not affiliated with or endorsed by the IFRS Foundation or Anthropic.
 
